@@ -1,22 +1,15 @@
 Welcome to the joytown wiki!
 
 
-# Test 1
+# User
 
-hello world
+# Student
 
-# Test 2 
+# School
 
-hello worldk
+# Department
 
-## Test 3
+# Group
 
-djdjdj
+# Category
 
-### Heading 3
-
-#### Heading 4
-
-##### Heading 5
-
-###### Heading 6
