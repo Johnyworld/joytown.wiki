@@ -5,7 +5,14 @@ Welcome to the joytown wiki!
 
 ## login
 
-### `POST /api/v1/login`
+### `POST v1 login`
+REQ
+```
+
+```
+RES
+```
+```
 
 # User
 
