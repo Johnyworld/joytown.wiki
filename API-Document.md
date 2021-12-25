@@ -6,12 +6,13 @@ Welcome to the joytown wiki!
 ## login
 
 ### `POST v1 login`
-REQ
+params
 ```
 
 ```
-RES
+200 OK
 ```
+
 ```
 
 # User
