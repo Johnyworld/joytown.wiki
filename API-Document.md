@@ -5,12 +5,12 @@ Welcome to the joytown wiki!
 
 ## login
 
-### `POST v1 login`
+### POST v1 login
 params
 ```
 
 ```
-200 OK
+`200 OK`
 ```
 
 ```
