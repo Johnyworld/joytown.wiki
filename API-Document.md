@@ -6,6 +6,9 @@ Welcome to the joytown wiki!
 ## login
 
 ### POST v1 login
+
+- `/api/v1/login`
+
 params
 ```
 
