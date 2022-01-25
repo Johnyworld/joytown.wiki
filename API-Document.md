@@ -3,7 +3,7 @@ Welcome to the joytown wiki!
 
 # Auth
 
-## login
+## 로그인
 
 ### POST v1 login
 
@@ -11,14 +11,15 @@ Welcome to the joytown wiki!
 
 params
 ```
-
+email: string;
+password: string;
 ```
 `200 OK`
 ```
 
 ```
 
-## logout
+## 로그아웃
 
 ### POST v1 logout
 
@@ -30,6 +31,11 @@ params
 ```
 true
 ```
+
+## 비밀번호 재설정
+
+## 계정 찾기
+
 
 # User
 
