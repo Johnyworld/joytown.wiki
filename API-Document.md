@@ -4,26 +4,38 @@ Welcome to the joytown wiki!
 # Auth
 
 ## 로그인
+### POST `/api/v1/auth`
 
-### POST v1 login
-
-- `/api/v1/login`
-
-params
+parameters
 ```
 email: string;
 password: string;
 ```
-`200 OK`
+
+response
+```
+ok: true,
+data: {
+  ...User,
+  access_token: string;
+}
 ```
 
+사용자를 찾을 수 없음
 ```
+ok: false,
+code: 'USER__NOT_FOUND',
+```
+
+비밀번호가 틀림
+```
+ok: false,
+code: 'AUTH__PASSWORD_IS_INCORRECT',
+```
+
 
 ## 로그아웃
-
-### POST v1 logout
-
-- `/api/v1/logout`
+### DELETE `/api/v1/auth`
 
 - No params
 
@@ -33,20 +45,16 @@ true
 ```
 
 ## 비밀번호 재설정
+### PATCH `/api/v1/auth`
 
 ## 계정 찾기
 
 
 # User
 
-# Student
+## 회원가입
+### POST `/api/v1/user`
 
-# School
-
-# Department
-
-# Group
-
-# Category
-
-# Event
+`ok: true, code: 'USER__ALREADY_EXISTS'`
+```
+```
