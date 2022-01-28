@@ -4,7 +4,7 @@ Welcome to the joytown wiki!
 # Auth
 
 ## 로그인
-`POST /api/v1/auth`
+**POST `/api/v1/auth`**
 
 parameter
 ```
@@ -25,14 +25,11 @@ errors
 |403|Forbidden|비밀번호가 틀림
 |404|Not Found|사용자를 찾을 수 없음
 
-
-
-
 ## 로그아웃
-### DELETE `/api/v1/auth`
+**DELETE `/api/v1/auth`**
 
 ## 비밀번호 재설정
-### PATCH `/api/v1/auth`
+**PATCH `/api/v1/auth`**
 
 ## 계정 찾기
 
@@ -40,7 +37,7 @@ errors
 # User
 
 ## 회원가입
-### POST `/api/v1/user`
+**POST `/api/v1/user`**
 
 parameter
 ```
