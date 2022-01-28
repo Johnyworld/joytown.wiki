@@ -21,6 +21,7 @@ access_token: string;
 errors
 |status|error|response|
 |:---|:---|:---|
+|400|Bad Request|잘못 된 요청
 |403|Forbidden|비밀번호가 틀림
 |404|Not Found|사용자를 찾을 수 없음
 
@@ -47,16 +48,17 @@ name: string;
 password: string;
 email: string;
 ```
-`200 OK`: 성공
+
+response
 ```
 name: string;
 password: string;
 email: string;
 ```
-
-`400 Bad Request`: 잘못 된 요청
-
-`409 Conflict`: 이미 존재하는 회원
+|status|error|response|
+|:---|:---|:---|
+|400|Bad Request|잘못 된 요청
+|409|Conflict|이미 존재하는 회원
 
 
 ***
