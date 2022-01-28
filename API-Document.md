@@ -70,5 +70,6 @@ email: string;
 ```
 
 status: `400`: 잘못 된 요청
+
 status: `409`: 이미 존재하는 회원
 
