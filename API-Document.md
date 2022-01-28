@@ -28,6 +28,7 @@ errors
 ## 로그아웃
 **DELETE `/api/v1/auth`**
 
+---
 
 # User
 
