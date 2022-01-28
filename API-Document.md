@@ -28,11 +28,6 @@ errors
 ## 로그아웃
 **DELETE `/api/v1/auth`**
 
-## 비밀번호 재설정
-**PATCH `/api/v1/auth`**
-
-## 계정 찾기
-
 
 # User
 
