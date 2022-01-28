@@ -1,10 +1,10 @@
 Welcome to the joytown wiki!
 
 
-# Auth
+## Auth
 
-## 로그인
-### POST `/api/v1/auth`
+### 로그인
+#### POST `/api/v1/auth`
 
 parameter
 ```
