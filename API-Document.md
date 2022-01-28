@@ -55,6 +55,19 @@ true
 ## 회원가입
 ### POST `/api/v1/user`
 
-`ok: true, code: 'USER__ALREADY_EXISTS'`
+parameter
 ```
+name: string;
+password: string;
+email: string;
 ```
+
+status: `200`: 성공
+```
+name: string;
+password: string;
+email: string;
+```
+
+status: `409`: 이미 존재하는 회원
+
