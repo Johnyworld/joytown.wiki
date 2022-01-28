@@ -1,10 +1,10 @@
 Welcome to the joytown wiki!
 
 
-## Auth
+# Auth
 
-### 로그인
-#### POST `/api/v1/auth`
+## 로그인
+`POST /api/v1/auth`
 
 parameter
 ```
@@ -12,15 +12,19 @@ email: string;
 password: string;
 ```
 
-`200 OK`
+response
 ```
 ...User;
 access_token: string;
 ```
 
-`403 Forbidden`: 비밀번호가 틀림
+errors
+|status|error|response|
+|:---|:---|:---|
+|403|Forbidden|비밀번호가 틀림
+|404|Not Found|사용자를 찾을 수 없음
 
-`404 Not Found`: 사용자를 찾을 수 없음
+
 
 
 ## 로그아웃
@@ -54,3 +58,7 @@ email: string;
 
 `409 Conflict`: 이미 존재하는 회원
 
+
+***
+
+***
