@@ -61,15 +61,14 @@ name: string;
 password: string;
 email: string;
 ```
-
-status: `200`: 성공
+`200 OK`: 성공
 ```
 name: string;
 password: string;
 email: string;
 ```
 
-status: `400`: 잘못 된 요청
+`400 Bad Request`: 잘못 된 요청
 
-status: `409`: 이미 존재하는 회원
+`409 Conflict`: 이미 존재하는 회원
 
