@@ -25,9 +25,6 @@ errors
 |403|Forbidden|비밀번호가 틀림
 |404|Not Found|사용자를 찾을 수 없음
 
-## 로그아웃
-**DELETE `/api/auth`**
-
 ---
 
 # User
