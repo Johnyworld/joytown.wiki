@@ -1,6 +1,4 @@
-Welcome to the joytown wiki!
-
-- [데이터 모델 참고](https://drawsql.app/johnyworld/diagrams/joytown)
+[데이터 모델 참고](https://drawsql.app/johnyworld/diagrams/joytown)
 
 # Auth
 
