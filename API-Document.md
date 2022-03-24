@@ -105,7 +105,7 @@ true
 |404|Not Found|유효하지 않은 코드
 
 
-## 비밀번호 변경
+## 비밀번호 재설정
 **PUT `/api/user/password`**
 
 parameter
