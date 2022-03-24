@@ -81,6 +81,9 @@ email: string;
 ```
 
 response
+```
+true
+```
 |status|error|response|
 |:---|:---|:---|
 |404|Not Found|사용자를 찾을 수 없음
