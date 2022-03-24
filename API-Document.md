@@ -97,8 +97,8 @@ code: string;
 ```
 
 response
-```
-expiredAt: string;
+```js
+expiredAt: string; // Datetime as ISOString
 ```
 |status|error|response|
 |:---|:---|:---|
