@@ -98,7 +98,7 @@ code: string;
 
 response
 ```
-true
+expiredAt: string;
 ```
 |status|error|response|
 |:---|:---|:---|
